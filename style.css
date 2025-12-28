@@ -1,0 +1,426 @@
+/*---------------- Navbar Styling ----------------*/
+
+/* Navbar background */
+.navbar {
+    background-color: #4a90e2; /* main navbar color */
+    padding: 0.5rem 1rem;      /* vertical and horizontal padding */
+}
+
+/* Navbar links and icons */
+.navbar .nav-link,
+.navbar .btn,
+.navbar .dropdown-item {
+    color: #fff;               /* white text/icons */
+    transition: color 0.3s;    /* smooth hover transition */
+}
+
+/* Navbar links hover */
+.navbar .nav-link:hover,
+.navbar .btn:hover,
+.navbar .dropdown-item:hover {
+    color: #ffd700;            /* hover color (gold) */
+}
+
+/* Logo spacing */
+.navbar img {
+    height: 40px;              /* ensure logo is consistent */
+    margin-right: 0.5rem;      /* space between logo and search */
+}
+
+/* Search box styling */
+.navbar .form-control {
+    flex-grow: 1;              /* expand input to fill available space */
+    min-width: 800px;          /* prevents input from shrinking too much */
+    border-radius: 0.25rem;    /* rounded corners */
+    border: 1px solid #ccc;    /* subtle border */
+}
+
+/* Search button styling */
+.navbar .btn-outline-secondary {
+    color: #4a90e2;
+    border-color: #fff;
+    background-color: #fff;
+    transition: all 0.3s;
+}
+
+.navbar .btn-outline-secondary:hover {
+    color: #fff;
+    background-color: #ffd700;  /* hover color */
+    border-color: #ffd700;
+}
+
+/* Dropdown menu customization */
+.navbar .dropdown-menu {
+    background-color: #4a90e2;  /* match navbar */
+}
+
+.navbar .dropdown-item {
+    color: #fff;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: #357ab8;  /* darker hover effect */
+}
+/* --------------------- Responsive Design --------------------- */
+
+/* Small screens (Mobile) */
+@media (max-width: 576px) {
+    .navbar {
+        padding: 0.5rem 0.5rem; /* Reduced padding for smaller screens */
+    }
+
+    /* Navbar links and button stacking */
+    .navbar .navbar-nav {
+        margin-top: 10px;
+        flex-direction: column; /* stack items vertically */
+        width: 100%;           /* full width */
+    }
+
+    .navbar .nav-item {
+        text-align: center;    /* center-align menu items */
+        margin-bottom: 10px;    /* space between items */
+    }
+
+    /* Adjust search box and button */
+    .navbar .form-control {
+        width: 100%;            /* make search box take full width */
+        margin-bottom: 10px;    /* space below search */
+    }
+
+    .navbar .btn-outline-secondary {
+        width: 100%;            /* make button take full width */
+    }
+
+    /* Adjust logo for smaller screens */
+    .navbar img {
+        height: 35px;           /* smaller logo */
+    }
+}
+
+/* Medium screens (Tablets) */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.5rem 1rem; /* normal padding for tablets */
+    }
+
+    /* Stack the navbar items vertically on medium screens */
+    .navbar .navbar-nav {
+        flex-direction: column;
+    }
+
+    .navbar .nav-item {
+        text-align: center;   /* center-align items */
+        margin-bottom: 10px;   /* space between items */
+    }
+
+    /* Adjust search box for tablets */
+    .navbar .form-control {
+        width: 100%;           /* full width on tablets */
+        margin-bottom: 10px;
+    }
+
+    .navbar .btn-outline-secondary {
+        width: 100%;
+    }
+
+    /* Adjust logo for medium screens */
+    .navbar img {
+        height: 40px;          /* keep logo consistent */
+    }
+}
+
+/* Large screens (Desktop) */
+@media (min-width: 769px) {
+    .navbar .navbar-nav {
+        flex-direction: row;   /* horizontal navbar items */
+    }
+
+    .navbar .nav-item {
+        text-align: left;      /* left-align items */
+        margin-right: 20px;    /* space between items */
+    }
+
+    /* Adjust search box width */
+    .navbar .form-control {
+        width: 300px;          /* fixed width for search box */
+    }
+
+    /* Maintain button width */
+    .navbar .btn-outline-secondary {
+        width: auto;
+    }
+}
+
+
+.side-menu {
+    height: 95vh;
+    width: 18%;
+    font-size: 14px;
+    float: left;
+    z-index: 2;
+    background-color: #d43838;
+}
+.side-menu {
+  margin-left: 10px;
+
+}
+.side-menu li {
+    list-style-type: none;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.side-menu ul li:hover
+ { 
+        color:lightblue;
+
+ }
+ .side-menu ul li ul 
+ {
+    display: none;
+    z-index: 10;
+    top: 77px;
+
+ }
+ .side-menu ul li:hover ul 
+ {
+    display: block;
+    height: 400px;
+    margin-left: 12%;
+    padding: 0 100px 10px 10px;
+    position: fixed;
+    background: gray;
+    box-shadow: 1px 1px 4px 1px rgb(0, 0,0, 0,5);
+ }
+.fa-angle-right {
+    margin-top: 4px;
+    margin-right: 10px;
+    float: right;
+}
+@media only screen and (max-width:980px)
+{
+   .side-menu
+   {
+     width: 36%;
+     z-index:20 ;
+     top: 133px; ;
+     position: fixed;
+     font-size: 20px;
+   }
+}
+.side-menu ul li ul 
+{
+    top: 133px;
+}
+.side-menu ul li:hover ul
+{
+    margin-left: 30%;
+}
+.slider 
+{
+    width:100%;
+    margin-left:0%;
+    padding:0 10px;
+
+}
+.carousel-item   
+{
+
+	height : 700px;
+    width: 150%;
+    object-fit: cover;
+}
+.carousel 
+{
+    box-shadow: 1px 1px 4px 1px rgba (0,0,0,0,5);
+}
+.carousel-indicators
+{
+    z-index: 5;
+}
+@media only screen and  (max-width:980px)
+{
+    .slider
+    {
+       width:120%;
+       margin-left:0%;
+    }
+}
+.feature-categories
+{
+    margin:0;
+}
+.feature-categories img
+{
+    margin-right:0;
+    padding:25px 30px;
+    transition:1s;
+    cursor:pointer;
+    width:88%;
+    height: 90%;
+
+}
+.feature-categories img:hover
+{
+    transform:scale(1.1);
+}
+.title-box {
+  background-color: yellow;
+  color:black;                 /* FIX */
+  width: 160px;
+  padding: 10px 12px;
+  height: auto;                /* FIX */
+  margin-bottom: 25px;
+  position: relative;          /* REQUIRED for ::after */
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+/* Arrow effect */
+.title-box::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -40px;
+  
+
+  border-top: 30px solid yellow;
+  border-right: 50px solid transparent;
+}
+
+
+
+.product-top {
+  position: relative;
+  overflow: hidden;
+  height: 80%;
+}
+
+.product-top img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+/* Zoom image on hover */
+.product-top:hover img {
+  transform: scale(1.1);
+}
+
+/* Overlay buttons */
+.overlay-right {
+  position: absolute;
+  top: 20%;
+  right: -50px; /* hidden initially */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: right 0.4s ease;
+}
+
+/* Slide buttons on hover */
+.product-top:hover .overlay-right {
+  right: 10px;
+}
+
+.overlay-right .btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 0;
+}
+
+/* Product bottom */
+.product-bottom h3 {
+  font-size: 18px;
+  font-weight: bold;
+}
+.product-bottom h5{
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+.new-products{
+    margin: 50px 0;
+}
+/*---------------website-features-----------------*/
+.website-features{
+    margin: 60px 0;
+}
+.website-features img{
+    width: 40px;
+}
+.feature-text{
+    margin-top: 10px;
+    float: right;
+    width: 80%;
+    padding-left: 20px;
+}
+.feature-box{
+    padding-top: 20px;
+}
+/*-------------footer---------------*/
+.footer{
+    margin-top: 50px;
+    background: black;
+    color: #fff;
+}
+.footer h1{
+    font-size: 15px;
+    margin: 25px 0;
+}
+.footer p{
+    font-size: 12px;
+}
+.footer-image img{
+    width: 150px;
+}
+.footer .row .fa {
+    padding-right: 20px;
+    font-size: 15px;
+}
+/*-----------single-product------------*/
+.single-product{
+    margin-top: 70px;
+}
+.new-arrival{
+    background: green;
+    width: 50px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.col-md-7 h2{
+    color: #555;
+
+}
+.single-product .price{
+    color: orange;
+    font-size: 26px;
+    font-weight: bold;
+    padding-top: 20px;
+}
+.single-product input{
+    border: 1px solid #ccc;
+    font-weight: bold;
+    height: 33px;
+    text-align: center;
+    width: 30px;
+}
+.single-product .btn-primary{
+    background: orange !important;
+    color: #fff;
+    font-size: 15px;
+    margin-left: 20px;
+    border: none;
+    box-shadow: none !important;
+}
+/*--------------product-description--------------*/
+.product-description h6{
+    margin-top: 50px;
+    color: orange;
+}
+.product-description p{
+    margin-top: 30px;
+}
